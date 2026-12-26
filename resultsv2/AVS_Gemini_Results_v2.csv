@@ -1,0 +1,325 @@
+﻿Video_Name;Prompt_Stratejisi;mIoU_Skoru;Gercek_Degerler_GT;AI_Tahminleri;Tahmin_Sayisi;Tarih;;;;;;;;
+"01_glove_cam1_720.mp4,Zero-Shot,0.3206,""1. 23.12s - 40.25s | 1";;;;;;;;
+2. 44.39s - 57.58s | 2;;;;;;;;
+3. 69.21s - 124.4s | 3;;;;;;;;
+4. 126.05s - 169.57s | 4;;;;;;;;
+5. 172.1s - 312.24s | 5;;;;;;;;
+6. 318.1s - 332.0s | 6;;;;;;;;
+7. 339.1s - 356.0s | 7;;;;;;;;
+8. 361.03s - 430.21s | 8;;;;;;;;
+"9. 431.4s - 459.34s | 9"",""1. 19.0s - 65.0s | taban_parcasini_hazirlama_delme (Güven: 0.98)";;;;;;;;
+2. 65.0s - 140.0s | ilk_iki_yan_parcasini_yapistirma (Güven: 0.97);;;;;;;;
+3. 140.0s - 220.0s | sonraki_iki_yan_parcasini_yapistirma (Güven: 0.97);;;;;;;;
+4. 220.0s - 250.0s | ilk_iki_yan_parcasini_tabana_monte_etme (Güven: 0.98);;;;;;;;
+5. 250.0s - 319.0s | kalan_iki_yan_parcasini_tabana_monte_etme (Güven: 0.98);;;;;;;;
+6. 319.0s - 420.0s | ilk_iki_yan_parcasini_tabana_vidalama (Güven: 0.96);;;;;;;;
+7. 420.0s - 515.0s | kalan_iki_yan_parcasini_tabana_vidalama (Güven: 0.96);;;;;;;;
+8. 515.0s - 555.0s | kapagi_yapistirma_ve_yerlestirme (Güven: 0.97);;;;;;;;
+"9. 555.0s - 747.0s | kapagi_vidalama (Güven: 0.97)"",9,2026-05-14 14:36:21";;;;;;;;
+"01_glove_cam1_720.mp4,Few-Shot,0.4654,""1. 23.12s - 40.25s | 1";;;;;;;;
+2. 44.39s - 57.58s | 2;;;;;;;;
+3. 69.21s - 124.4s | 3;;;;;;;;
+4. 126.05s - 169.57s | 4;;;;;;;;
+5. 172.1s - 312.24s | 5;;;;;;;;
+6. 318.1s - 332.0s | 6;;;;;;;;
+7. 339.1s - 356.0s | 7;;;;;;;;
+8. 361.03s - 430.21s | 8;;;;;;;;
+"9. 431.4s - 459.34s | 9"",""1. 19.0s - 40.0s | urun_kurulumu_ve_isaretleme (Güven: 0.95)";;;;;;;;
+2. 40.0s - 64.0s | taban_delme_islemi (Güven: 0.95);;;;;;;;
+3. 66.0s - 89.0s | ilk_iki_yan_paneli_monte_etme (Güven: 0.95);;;;;;;;
+4. 89.0s - 125.0s | kalan_iki_yan_paneli_monte_etme (Güven: 0.95);;;;;;;;
+5. 125.0s - 149.0s | yan_yapiyi_sabitleme (Güven: 0.95);;;;;;;;
+6. 149.0s - 171.0s | ust_paneli_yerlestirme_ve_oturtma (Güven: 0.95);;;;;;;;
+7. 179.0s - 215.0s | tornavida_hazirligi_ve_ilk_iki_vida (Güven: 0.95);;;;;;;;
+8. 219.0s - 266.0s | orta_montaj_vidalarini_sikma (Güven: 0.95);;;;;;;;
+"9. 269.0s - 313.0s | son_vidalar_ve_tamamlama (Güven: 0.95)"",9,2026-05-14 14:40:32";;;;;;;;
+"01_glove_cam1_720.mp4,Temporal CoT,0.2452,""1. 23.12s - 40.25s | 1";;;;;;;;
+2. 44.39s - 57.58s | 2;;;;;;;;
+3. 69.21s - 124.4s | 3;;;;;;;;
+4. 126.05s - 169.57s | 4;;;;;;;;
+5. 172.1s - 312.24s | 5;;;;;;;;
+6. 318.1s - 332.0s | 6;;;;;;;;
+7. 339.1s - 356.0s | 7;;;;;;;;
+8. 361.03s - 430.21s | 8;;;;;;;;
+"9. 431.4s - 459.34s | 9"",""1. 18.0s - 105.0s | karton_sablon_hazirlama (Güven: 0.95)";;;;;;;;
+2. 105.0s - 216.0s | ilk_kutu_yan_panellerini_yapistirma_ve_ilk_birlestirme (Güven: 0.98);;;;;;;;
+3. 216.0s - 250.0s | ilk_kutu_yan_panelleri_montajini_tamamlama (Güven: 0.98);;;;;;;;
+4. 250.0s - 319.0s | ilk_kutu_alt_panelini_takma (Güven: 0.98);;;;;;;;
+5. 319.0s - 416.0s | ilk_kutu_alt_panelinin_ilk_iki_vidayi_sikma (Güven: 0.97);;;;;;;;
+6. 416.0s - 504.0s | ilk_kutu_alt_panelinin_son_iki_vidayi_sikma (Güven: 0.97);;;;;;;;
+7. 504.0s - 535.0s | ilk_kutu_ust_panelini_yerlestirme_ve_yapistirma (Güven: 0.98);;;;;;;;
+8. 538.0s - 655.0s | ikinci_kutu_yan_panellerini_yapistirma_ve_birlestirme (Güven: 0.97);;;;;;;;
+"9. 655.0s - 748.0s | ikinci_kutu_alt_ve_ust_panelini_takma (Güven: 0.97)"",9,2026-05-14 14:44:08";;;;;;;;
+01_glove_cam2_720.mp4;Zero-Shot;0.4078;"1. 23.12s - 40.25s | 1
+2. 44.39s - 57.58s | 2
+3. 69.21s - 124.4s | 3
+4. 126.05s - 169.57s | 4
+5. 172.1s - 312.24s | 5
+6. 318.1s - 332.0s | 6
+7. 339.1s - 356.0s | 7
+8. 361.03s - 430.21s | 8
+9. 431.4s - 459.34s | 9";"1. 0.0s - 19.0s | calisma_alani_kurulumu_ve_ilk_hazirliklar (Güven: 0.9)
+2. 19.0s - 44.0s | taban_parcasini_işaretleme_ve_pilot_delikler_açma (Güven: 0.98)
+3. 44.0s - 70.0s | ilk_iki_yan_parcasina_tutkal_sürme (Güven: 0.95)
+4. 70.0s - 99.0s | kalan_iki_yan_parcasina_tutkal_sürme (Güven: 0.95)
+5. 99.0s - 140.0s | dört_yan_cercevenin_tamamini_monte_etme_ve_sabitme (Güven: 0.98)
+6. 140.0s - 174.0s | önceden_delinmis_taban_parçasini_montajli_cerceveye_takma (Güven: 0.98)
+7. 174.0s - 209.0s | kutunun_ilk_dört_vida_deligini_önceden_delme (Güven: 0.98)
+8. 209.0s - 240.0s | kutunun_kalan_dört_vida_deligini_önceden_delme (Güven: 0.98)
+9. 240.0s - 315.0s | kutuyu_sekiz_vidayla_sabitleme (Güven: 0.98)";9;2026-05-14 14:56:44
+01_glove_cam2_720.mp4;Few-Shot;0.0;"1. 23.12s - 40.25s | 1
+2. 44.39s - 57.58s | 2
+3. 69.21s - 124.4s | 3
+4. 126.05s - 169.57s | 4
+5. 172.1s - 312.24s | 5
+6. 318.1s - 332.0s | 6
+7. 339.1s - 356.0s | 7
+8. 361.03s - 430.21s | 8
+9. 431.4s - 459.34s | 9";Analiz Başarısız (Yok);0;2026-05-14 15:00:43
+01_glove_cam2_720.mp4;Temporal CoT;0.0;"1. 23.12s - 40.25s | 1
+2. 44.39s - 57.58s | 2
+3. 69.21s - 124.4s | 3
+4. 126.05s - 169.57s | 4
+5. 172.1s - 312.24s | 5
+6. 318.1s - 332.0s | 6
+7. 339.1s - 356.0s | 7
+8. 361.03s - 430.21s | 8
+9. 431.4s - 459.34s | 9";Analiz Başarısız (Yok);0;2026-05-14 15:02:33
+01_noglove_cam1_720.mp4;Zero-Shot;0.4727;"1. 6.54s - 27.2s | 1
+2. 31.13s - 53.1s | 2
+3. 62.06s - 112.18s | 3
+4. 117.03s - 183.11s | 4
+5. 186.19s - 382.08s | 5
+6. 389.09s - 409.1s | 6
+7. 415.08s - 426.13s | 7
+8. 436.26s - 530.38s | 8
+9. 532.55s - 563.55s | 9";"1. 7.0s - 27.0s | tahta_parcasini_delme_icin_isaretleme (Güven: 0.95)
+2. 30.0s - 53.0s | tahta_parcasinda_delikler_acma (Güven: 0.95)
+3. 59.0s - 149.0s | onceden_kesilmis_tahta_parcalarin_kenarlarini_egelerleme/zimparalama (Güven: 0.95)
+4. 156.0s - 305.0s | kutu_govdesinin_katmanlarini_biraraya_getirme (Güven: 0.95)
+5. 308.0s - 317.0s | kutunun_kapagini_yerlestirme_ve_hazirlama (Güven: 0.95)
+6. 323.0s - 349.0s | baslangic_guclendirme_icin_dis_bant_uygulama (Güven: 0.95)
+7. 400.0s - 525.0s | kutuyu_dis_uzun_vidalarla_sabitleme (Güven: 0.95)
+8. 529.0s - 607.0s | icerideki_bilesenleri_kucuk_vidalarla_sabitleme (Güven: 0.95)
+9. 611.0s - 706.0s | su_gecirmezlik/sızdırmazlık_icin_ic_yapistirici_ve_bant_uygulama (Güven: 0.95)";9;2026-05-14 15:10:10
+01_noglove_cam1_720.mp4;Few-Shot;0.3068;"1. 6.54s - 27.2s | 1
+2. 31.13s - 53.1s | 2
+3. 62.06s - 112.18s | 3
+4. 117.03s - 183.11s | 4
+5. 186.19s - 382.08s | 5
+6. 389.09s - 409.1s | 6
+7. 415.08s - 426.13s | 7
+8. 436.26s - 530.38s | 8
+9. 532.55s - 563.55s | 9";"1. 0.0s - 58.0s | malzeme_hazirligi_(ilk_parcayi_isaretleme_ve_delme) (Güven: 0.95)
+2. 59.0s - 150.0s | bilesen_tamamlama_(zimparalama_ve_temizleme) (Güven: 0.95)
+3. 151.0s - 210.0s | taban_ve_ilk_yan_montaji (Güven: 0.95)
+4. 211.0s - 305.0s | kalan_yan_panellerin_montaji (Güven: 0.95)
+5. 306.0s - 349.0s | kapak_hazirligi_ve_ilk_yerlestirme (Güven: 0.95)
+6. 350.0s - 516.0s | kapak_baglama_(ilk_vida_seti) (Güven: 0.95)
+7. 517.0s - 607.0s | kapak_baglama_(ikinci_vida_seti) (Güven: 0.95)
+8. 608.0s - 707.0s | dahili_ve_harici_aksesuar_takma_(bloklar) (Güven: 0.95)
+9. 708.0s - 850.0s | kulp_montaji (Güven: 0.95)";9;2026-05-14 15:12:21
+01_noglove_cam1_720.mp4;Temporal CoT;0.2694;"1. 6.54s - 27.2s | 1
+2. 31.13s - 53.1s | 2
+3. 62.06s - 112.18s | 3
+4. 117.03s - 183.11s | 4
+5. 186.19s - 382.08s | 5
+6. 389.09s - 409.1s | 6
+7. 415.08s - 426.13s | 7
+8. 436.26s - 530.38s | 8
+9. 532.55s - 563.55s | 9";"1. 7s - 52s | karton_sablon_hazirlama (Güven: 0.95)
+2. 59s - 149s | ahsap_parcalari_zimparalama (Güven: 0.95)
+3. 205s - 305s | ahsap_kutu_govdesi_montaji (Güven: 0.97)
+4. 330s - 347s | ic_takviye_bandi_uygulama (Güven: 0.96)
+5. 400s - 504s | kutu_disi_vidalamasi_1_kisim (Güven: 0.9)
+6. 504s - 608s | kutu_disi_vidalamasi_2_kisim (Güven: 0.9)
+7. 615s - 629s | dahili_ahsap_destek_ekleme (Güven: 0.94)
+8. 630s - 707s | kucuk_parcalara_tutkal_uygulama (Güven: 0.93)
+9. 722s - 842s | dis_metal_seritlerin_takilmasi (Güven: 0.88)";9;2026-05-14 15:15:27
+01_noglove_cam2_720.mp4;Zero-Shot;0.3915;"1. 6.54s - 27.2s | 1
+2. 31.13s - 53.1s | 2
+3. 62.06s - 112.18s | 3
+4. 117.03s - 183.11s | 4
+5. 186.19s - 382.08s | 5
+6. 389.09s - 409.1s | 6
+7. 415.08s - 426.13s | 7
+8. 436.26s - 530.38s | 8
+9. 532.55s - 563.55s | 9";"1. 0.0s - 26.0s | taban_parcasini_olcum_ve_isaretleme (Güven: 0.98)
+2. 26.0s - 51.0s | taban_parcasini_delme (Güven: 0.98)
+3. 63.0s - 88.0s | ilk_iki_kucuk_destek_blogunu_yapistirma (Güven: 0.95)
+4. 88.0s - 118.0s | son_iki_kucuk_destek_blogunu_yapistirma (Güven: 0.95)
+5. 118.0s - 144.0s | ilk_yan_paneli_monte_etme_ve_cicekle_sabitleme (Güven: 0.97)
+6. 144.0s - 171.0s | ikinci_yan_paneli_monte_etme_ve_cicekle_sabitleme (Güven: 0.97)
+7. 187.0s - 205.0s | ucuncu_yan_paneli_bantla_hazirlama (Güven: 0.95)
+8. 205.0s - 232.0s | ucuncu_yan_paneli_takma_ve_ilk_vidayi_sikma (Güven: 0.97)
+9. 232.0s - 254.0s | ust_parcayi_takma_ve_ilk_vidalari_sikma (Güven: 0.97)";9;2026-05-14 15:19:59
+01_noglove_cam2_720.mp4;Few-Shot;0.3962;"1. 6.54s - 27.2s | 1
+2. 31.13s - 53.1s | 2
+3. 62.06s - 112.18s | 3
+4. 117.03s - 183.11s | 4
+5. 186.19s - 382.08s | 5
+6. 389.09s - 409.1s | 6
+7. 415.08s - 426.13s | 7
+8. 436.26s - 530.38s | 8
+9. 532.55s - 563.55s | 9";"1. 7.0s - 26.0s | panel_isaretleme_ve_olcum (Güven: 0.98)
+2. 30.0s - 52.0s | taban_paneli_delik_acma (Güven: 0.98)
+3. 104.0s - 127.0s | ilk_iki_yan_panelin_hizalanmasi (Güven: 0.97)
+4. 127.0s - 149.0s | ilk_iki_panelin_birbirine_gecirilmesi (Güven: 0.97)
+5. 155.0s - 225.0s | ucuncu_yan_panelin_montaji (Güven: 0.96)
+6. 230.0s - 303.0s | dorduncu_yan_panelin_montaji (Güven: 0.96)
+7. 308.0s - 340.0s | ust_kapagin_yerlestirilmesi_ve_delik_acma (Güven: 0.96)
+8. 355.0s - 418.0s | vidalama_oncesi_bantlama (Güven: 0.97)
+9. 420.0s - 455.0s | ana_kutu_yapisi_vidalamasi (Güven: 0.97)";9;2026-05-14 15:22:49
+01_noglove_cam2_720.mp4;Temporal CoT;0.4692;"1. 6.54s - 27.2s | 1
+2. 31.13s - 53.1s | 2
+3. 62.06s - 112.18s | 3
+4. 117.03s - 183.11s | 4
+5. 186.19s - 382.08s | 5
+6. 389.09s - 409.1s | 6
+7. 415.08s - 426.13s | 7
+8. 436.26s - 530.38s | 8
+9. 532.55s - 563.55s | 9";"1. 6.1s - 26.2s | birinci_blok_montaj (Güven: 0.98)
+2. 30.0s - 51.0s | ikinci_blok_montaj (Güven: 0.98)
+3. 51.0s - 89.0s | ucuncu_blok_montaj (Güven: 0.98)
+4. 89.0s - 129.0s | dorduncu_blok_montaj (Güven: 0.98)
+5. 129.0s - 170.0s | besinci_blok_montaj (Güven: 0.98)
+6. 170.0s - 222.0s | altinci_blok_montaj (Güven: 0.98)
+7. 222.0s - 305.0s | yedinci_blok_montaj (Güven: 0.98)
+8. 305.0s - 348.0s | sekizinci_blok_montaj (Güven: 0.98)
+9. 348.0s - 402.0s | dokuzuncu_blok_montaj (Güven: 0.98)";9;2026-05-14 15:25:33
+02_glove_cam1_720.mp4;Zero-Shot;0.2568;"1. 38.03s - 62.01s | 1
+2. 73.23s - 185.0s | 2
+3. 193.31s - 256.4s | 3
+4. 263.25s - 336.0s | 4
+5. 343.25s - 768.85s | 5
+6. 805.05s - 825.18s | 6
+7. 830.46s - 847.91s | 7
+8. 855.16s - 992.81s | 8
+9. 996.33s - 1052.41s | 9";"1. 0.0s - 30.0s | ilk_malzemeyi_hazirlama_ve_secme (Güven: 0.95)
+2. 30.0s - 105.0s | delme_noktalarini_isaretleme (Güven: 0.9)
+3. 115.0s - 306.0s | ahsap_panellere_delik_acma (Güven: 0.9)
+4. 306.0s - 400.0s | ahsap_parcalarin_kenarlarini_zimparalama (Güven: 0.85)
+5. 400.0s - 540.0s | yan_duvarlari_birbirine_gecirerek_monte_etme (Güven: 0.9)
+6. 540.0s - 718.0s | taban_panelini_yapistirma_ve_bantlama (Güven: 0.9)
+7. 718.0s - 1000.0s | kutuyu_vidalarla_guclendirme (Güven: 0.95)
+8. 1000.0s - 1250.0s | kutunun_dis_yuzeyini_boyama (Güven: 0.95)
+9. 1250.0s - 1600.0s | ust_elemanlarin_son_montaji (Güven: 0.95)";9;2026-05-14 22:59:19
+02_glove_cam1_720.mp4;Few-Shot;0.3174;"1. 38.03s - 62.01s | 1
+2. 73.23s - 185.0s | 2
+3. 193.31s - 256.4s | 3
+4. 263.25s - 336.0s | 4
+5. 343.25s - 768.85s | 5
+6. 805.05s - 825.18s | 6
+7. 830.46s - 847.91s | 7
+8. 855.16s - 992.81s | 8
+9. 996.33s - 1052.41s | 9";"1. 28.0s - 44.0s | Panel işaretleme ve ön hazırlık (Güven: 0.95)
+2. 45.0s - 83.0s | Panellerin ilk kısmının delinmesi (Güven: 0.9)
+3. 84.0s - 122.0s | Panellerin ikinci kısmının delinmesi (Güven: 0.9)
+4. 123.0s - 162.0s | Panellerin üçüncü kısmının delinmesi (Güven: 0.85)
+5. 163.0s - 182.0s | Panellerin son kısmının delinmesi (Güven: 0.9)
+6. 187.0s - 222.0s | Kutunun yan duvarlarının birbirine geçirilmesi (Güven: 0.95)
+7. 223.0s - 245.0s | Kutunun iç desteklerinin montajı (Güven: 0.9)
+8. 246.0s - 285.0s | Kutunun üst yapısının birleştirilmesi (Güven: 0.9)
+9. 286.0s - 318.0s | Son ara elemanların montajı ve ahşap kutunun tamamlanması (Güven: 0.9)";9;2026-05-14 23:05:13
+02_glove_cam1_720.mp4;Temporal CoT;0.2669;"1. 38.03s - 62.01s | 1
+2. 73.23s - 185.0s | 2
+3. 193.31s - 256.4s | 3
+4. 263.25s - 336.0s | 4
+5. 343.25s - 768.85s | 5
+6. 805.05s - 825.18s | 6
+7. 830.46s - 847.91s | 7
+8. 855.16s - 992.81s | 8
+9. 996.33s - 1052.41s | 9";"1. 39.0s - 106.0s | Marking wood pieces (Güven: 0.98)
+2. 106.0s - 129.0s | Drilling first panel (Güven: 0.98)
+3. 129.0s - 200.0s | Drilling second panel (Güven: 0.98)
+4. 200.0s - 237.0s | Drilling third panel (Güven: 0.98)
+5. 314.0s - 354.0s | Sanding smaller wood pieces (Güven: 0.98)
+6. 355.0s - 435.0s | Assembling first box wall section with mallet (Güven: 0.98)
+7. 435.0s - 515.0s | Assembling second box wall section with mallet (Güven: 0.98)
+8. 515.0s - 540.0s | Assembling third box wall section with mallet (Güven: 0.98)
+9. 540.0s - 605.0s | Attaching top lid with glue (Güven: 0.98)";9;2026-05-14 23:09:40
+02_glove_cam2_720.mp4;Zero-Shot;0.3885;"1. 38.03s - 62.01s | 1
+2. 73.23s - 185.0s | 2
+3. 193.31s - 256.4s | 3
+4. 263.25s - 336.0s | 4
+5. 343.25s - 768.85s | 5
+6. 805.05s - 825.18s | 6
+7. 830.46s - 847.91s | 7
+8. 855.16s - 992.81s | 8
+9. 996.33s - 1052.41s | 9";"1. 20.0s - 37.0s | hazirlik_ve_taban_parcasinin_yerlestirilmesi (Güven: 0.95)
+2. 37.0s - 74.0s | ilk_yan_parcanin_konumlandirilmasi_ve_ilk_montaji (Güven: 0.95)
+3. 74.0s - 165.0s | ilk_deligi_delme (Güven: 0.95)
+4. 186.0s - 237.0s | kalan_yan_parcalarin_montaji (Güven: 0.95)
+5. 237.0s - 279.0s | kutu_cercevesini_tokmakla_sabitleme (Güven: 0.95)
+6. 280.0s - 389.0s | birinci_koseye_yapistirici_uygulama_ve_duzeltme (Güven: 0.95)
+7. 390.0s - 435.0s | ikinci_deligi_delme (Güven: 0.95)
+8. 450.0s - 485.0s | ikinci_koseye_yapistirici_uygulama_ve_duzeltme (Güven: 0.95)
+9. 495.0s - 838.0s | kalan_koselere_yapistirici_uygulama_ve_duzeltme (Güven: 0.95)";9;2026-05-14 23:16:41
+02_glove_cam2_720.mp4;Zero-Shot;0.3305;"1. 38.03s - 62.01s | 1
+2. 73.23s - 185.0s | 2
+3. 193.31s - 256.4s | 3
+4. 263.25s - 336.0s | 4
+5. 343.25s - 768.85s | 5
+6. 805.05s - 825.18s | 6
+7. 830.46s - 847.91s | 7
+8. 855.16s - 992.81s | 8
+9. 996.33s - 1052.41s | 9";"1. 0.0s - 27.0s | çalışma_alanı_hazırlığı_ve_taban_parçasının_alınması (Güven: 0.95)
+2. 27.0s - 74.0s | taban_panelini_delme_için_hazırlama (Güven: 0.9)
+3. 74.0s - 166.0s | taban_panelindeki_pilot_deliklerin_delinmesi (Güven: 0.9)
+4. 166.0s - 189.0s | taban_panelinin_mengeneden_çıkarılması_ve_matkabın_yerine_konulması (Güven: 0.95)
+5. 189.0s - 340.0s | tüm_yan_panellerin_elle_monte_edilmesi (Güven: 0.85)
+6. 340.0s - 435.0s | yapıştırıcının_uygulanması_ve_kutu_çerçevesinin_sıkıştırılması (Güven: 0.92)
+7. 435.0s - 587.0s | kutunun_vidalarla_sabitlenmesi_(birinci_aşama) (Güven: 0.88)
+8. 587.0s - 709.0s | kutunun_vidalarla_sabitlenmesi_(ikinci_aşama) (Güven: 0.88)
+9. 709.0s - 779.0s | son_ayarlamalar_ve_montajın_tamamlanması (Güven: 0.93)";9;2026-05-14 23:29:30
+02_glove_cam2_720.mp4;Few-Shot;0.3982;"1. 38.03s - 62.01s | 1
+2. 73.23s - 185.0s | 2
+3. 193.31s - 256.4s | 3
+4. 263.25s - 336.0s | 4
+5. 343.25s - 768.85s | 5
+6. 805.05s - 825.18s | 6
+7. 830.46s - 847.91s | 7
+8. 855.16s - 992.81s | 8
+9. 996.33s - 1052.41s | 9";"1. 27.0s - 44.0s | taban_ve_ilk_yan_panelin_hizalanmasi_ve_birlestirilmesi (Güven: 0.95)
+2. 44.0s - 65.0s | ikinci_yan_panelin_hizalanmasi_ve_birlestirilmesi (Güven: 0.95)
+3. 65.0s - 73.0s | ucuncu_yan_panelin_hizalanmasi_ve_birlestirilmesi (Güven: 0.95)
+4. 73.0s - 160.0s | matkap_ile_ana_yapi_koselerinin_vidalanmasi (Güven: 0.95)
+5. 160.0s - 186.0s | dorduncu_yan_panelin_hizalanmasi_ve_birlestirilmesi (Güven: 0.95)
+6. 186.0s - 232.0s | ust_panelin_hizalanmasi_ve_birlestirilmesi (Güven: 0.95)
+7. 232.0s - 270.0s | ust_panelin_ilk_iki_vidasinin_takilmasi (Güven: 0.95)
+8. 270.0s - 300.0s | ust_panelin_sonraki_iki_vidasinin_takilmasi (Güven: 0.95)
+9. 300.0s - 340.0s | kalan_vidalarin_takilmasi_ve_son_kontrol (Güven: 0.95)";9;2026-05-14 23:33:03
+02_glove_cam2_720.mp4;Temporal CoT;0.2571;"1. 38.03s - 62.01s | 1
+2. 73.23s - 185.0s | 2
+3. 193.31s - 256.4s | 3
+4. 263.25s - 336.0s | 4
+5. 343.25s - 768.85s | 5
+6. 805.05s - 825.18s | 6
+7. 830.46s - 847.91s | 7
+8. 855.16s - 992.81s | 8
+9. 996.33s - 1052.41s | 9";"1. 28.1s - 104.0s | taban_parcasini_montaj_icin_hazirlama (Güven: 0.98)
+2. 114.0s - 152.0s | taban_parcasina_pilot_delikler_acma (Güven: 0.98)
+3. 153.0s - 228.0s | birinci_yan_paneli_tabana_ilk_vidalarla_tuturma (Güven: 0.98)
+4. 229.0s - 305.0s | birinci_yan_panelin_tutundurmasini_tamamlama (Güven: 0.98)
+5. 306.0s - 349.0s | ikinci_yan_paneli_cakiyla_yerine_oturtma (Güven: 0.98)
+6. 350.0s - 426.0s | ucuncu_yan_paneli_ilk_cakiyla_yerlestirme (Güven: 0.98)
+7. 427.0s - 450.0s | ucuncu_yan_panelin_cakiyla_tutundurmasini_tamamlama (Güven: 0.98)
+8. 451.0s - 529.0s | dorduncu_yan_paneli_ilk_cakiyla_yerlestirme (Güven: 0.98)
+9. 530.0s - 601.0s | dorduncu_yan_panelin_cakiyla_tutundurmasini_tamamlama (Güven: 0.98)";9;2026-05-14 23:36:13
+02_noglove_cam2_720.mp4;Zero-Shot;0.0;"1. 5.71s - 32.08s | 1
+2. 33.03s - 113.78s | 2
+3. 121.86s - 161.31s | 3
+4. 162.55s - 285.6s | 4
+5. 289.41s - 616.55s | 5
+6. 636.0s - 660.18s | 6
+7. 669.16s - 687.0s | 7
+8. 692.33s - 840.91s | 8
+9. 843.41s - 916.6s | 9";"1. 0.0s - 0.33s | taban_panelini_isaretleme (Güven: 0.98)
+2. 0.33s - 0.56s | birinci_taban_panelinde_pilot_delikler_acma (Güven: 0.98)
+3. 0.56s - 1.14s | ikinci_taban_panelini_isaretleme (Güven: 0.97)
+4. 1.14s - 1.52s | ikinci_taban_panelinde_pilot_delikler_acma (Güven: 0.97)
+5. 2.0s - 2.4s | yan_panelleri_montaj_icin_hazirlama (Güven: 0.95)
+6. 2.4s - 3.28s | yan_panellere_yapistirici_surme_ve_ilk_iki_paneli_monte_etme (Güven: 0.96)
+7. 3.28s - 4.05s | kalan_iki_yan_paneli_tabana_tokmak_ile_monte_etme (Güven: 0.97)
+8. 4.05s - 4.35s | kutunun_ilk_bant_seridini_uygulama (Güven: 0.95)
+9. 4.35s - 5.0s | kutunun_ikinci_bant_seridini_uygulama (Güven: 0.95)";9;2026-05-14 23:45:26

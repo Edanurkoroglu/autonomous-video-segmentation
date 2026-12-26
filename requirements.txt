@@ -1,0 +1,8 @@
+google-genai
+openai
+dashscope
+pandas
+python-dotenv
+requests
+tqdm
+rich
