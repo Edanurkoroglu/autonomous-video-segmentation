@@ -57,13 +57,11 @@ Multimodal LLM'lerden ve ileri **prompt mühendisliği** stratejilerinden yararl
 ## Proje Yapısı
 
 ```text
-├── avs_pipeline_v2.py   # Güncel V2 multimodal video segmentasyon ve kıyaslama hattı
-├── avs_pipeline.py      # V1 temel segmentasyon hattı
+├── avs_pipeline_v2.py   # Multimodal video segmentasyon ve kıyaslama hattı
 ├── post_process_v2.py   # Çıktı CSV'lerini aşama bazlı tablolara dönüştüren son-işleme aracı
 ├── generate_chart.py    # Zero-Shot / Few-Shot / Temporal CoT mIoU karşılaştırma grafiği
-├── results/             # V1 model karşılaştırma çıktıları (CSV)
-├── resultsv2/           # V2 model karşılaştırma çıktıları (CSV)
-├── state/               # Deney durum takip dosyaları (JSON)
+├── resultsv2/           # Model karşılaştırma çıktıları (CSV)
+├── state/               # Deney durum takip dosyası (JSON)
 ├── requirements.txt
 ├── .env.example
 ├── .gitignore
